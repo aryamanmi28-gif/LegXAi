@@ -1,0 +1,1 @@
+# LegXAI Application package

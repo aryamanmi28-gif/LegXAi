@@ -1,0 +1,101 @@
+act_id,act_name,section_number,category,year_enacted,description,applicable_case_type
+1,"Bharatiya Nyaya Sanhita, 2023",Section 318,Criminal,2023,Cheating and fraud offences,Criminal
+2,"Bharatiya Nagarik Suraksha Sanhita, 2023",Section 173,Procedure,2023,Investigation procedures,Criminal
+3,"Bharatiya Sakshya Adhiniyam, 2023",Section 63,Evidence,2023,Admissibility of electronic evidence,All
+4,"Information Technology Act, 2000",Section 66,Cyber,2000,Computer-related offences,Cyber Crime
+5,"Companies Act, 2013",Section 241,Corporate,2013,Oppression and mismanagement,Corporate
+6,"Consumer Protection Act, 2019",Section 35,Consumer,2019,Consumer complaints,Consumer
+7,"Transfer of Property Act, 1882",Section 54,Property,1882,Sale of immovable property,Property
+8,"Income Tax Act, 1961",Section 147,Tax,1961,Income escaping assessment,Tax
+9,"GST Act, 2017",Section 74,Tax,2017,Tax not paid or short paid,Tax
+10,"Arbitration and Conciliation Act, 1996",Section 34,Arbitration,1996,Setting aside arbitral awards,Commercial
+11,"Indian Contract Act, 1872",Section 73,Contract,1988,"Provisions under Indian Contract Act, 1872",Contract
+12,"Specific Relief Act, 1963",Section 10,Civil,1988,"Provisions under Specific Relief Act, 1963",Civil
+13,"Motor Vehicles Act, 1988",Section 166,Motor,1988,"Provisions under Motor Vehicles Act, 1988",Motor
+14,"NDPS Act, 1985",Section 21,Criminal,1988,"Provisions under NDPS Act, 1985",Criminal
+15,"POCSO Act, 2012",Section 4,Criminal,2000,"Provisions under POCSO Act, 2012",Criminal
+16,"Prevention of Corruption Act, 1988",Section 7,Criminal,1988,"Provisions under Prevention of Corruption Act, 1988",Criminal
+17,"Competition Act, 2002",Section 3,Corporate,2000,"Provisions under Competition Act, 2002",Corporate
+18,"SARFAESI Act, 2002",Section 13,Banking,2000,"Provisions under SARFAESI Act, 2002",Banking
+19,"RERA Act, 2016",Section 18,Real Estate,2000,"Provisions under RERA Act, 2016",Real Estate
+20,"Environment Protection Act, 1986",Section 15,Environment,1988,"Provisions under Environment Protection Act, 1986",Environment
+21,"Indian Contract Act, 1872",Section 73,Contract,1988,"Provisions under Indian Contract Act, 1872",Contract
+22,"Specific Relief Act, 1963",Section 10,Civil,1988,"Provisions under Specific Relief Act, 1963",Civil
+23,"Motor Vehicles Act, 1988",Section 166,Motor,1988,"Provisions under Motor Vehicles Act, 1988",Motor
+24,"NDPS Act, 1985",Section 21,Criminal,1988,"Provisions under NDPS Act, 1985",Criminal
+25,"POCSO Act, 2012",Section 4,Criminal,2000,"Provisions under POCSO Act, 2012",Criminal
+26,"Prevention of Corruption Act, 1988",Section 7,Criminal,1988,"Provisions under Prevention of Corruption Act, 1988",Criminal
+27,"Competition Act, 2002",Section 3,Corporate,2000,"Provisions under Competition Act, 2002",Corporate
+28,"SARFAESI Act, 2002",Section 13,Banking,2000,"Provisions under SARFAESI Act, 2002",Banking
+29,"RERA Act, 2016",Section 18,Real Estate,2000,"Provisions under RERA Act, 2016",Real Estate
+30,"Environment Protection Act, 1986",Section 15,Environment,1988,"Provisions under Environment Protection Act, 1986",Environment
+31,"Indian Contract Act, 1872",Section 73,Contract,1988,"Provisions under Indian Contract Act, 1872",Contract
+32,"Specific Relief Act, 1963",Section 10,Civil,1988,"Provisions under Specific Relief Act, 1963",Civil
+33,"Motor Vehicles Act, 1988",Section 166,Motor,1988,"Provisions under Motor Vehicles Act, 1988",Motor
+34,"NDPS Act, 1985",Section 21,Criminal,1988,"Provisions under NDPS Act, 1985",Criminal
+35,"POCSO Act, 2012",Section 4,Criminal,2000,"Provisions under POCSO Act, 2012",Criminal
+36,"Prevention of Corruption Act, 1988",Section 7,Criminal,1988,"Provisions under Prevention of Corruption Act, 1988",Criminal
+37,"Competition Act, 2002",Section 3,Corporate,2000,"Provisions under Competition Act, 2002",Corporate
+38,"SARFAESI Act, 2002",Section 13,Banking,2000,"Provisions under SARFAESI Act, 2002",Banking
+39,"RERA Act, 2016",Section 18,Real Estate,2000,"Provisions under RERA Act, 2016",Real Estate
+40,"Environment Protection Act, 1986",Section 15,Environment,1988,"Provisions under Environment Protection Act, 1986",Environment
+41,"Indian Contract Act, 1872",Section 73,Contract,1988,"Provisions under Indian Contract Act, 1872",Contract
+42,"Specific Relief Act, 1963",Section 10,Civil,1988,"Provisions under Specific Relief Act, 1963",Civil
+43,"Motor Vehicles Act, 1988",Section 166,Motor,1988,"Provisions under Motor Vehicles Act, 1988",Motor
+44,"NDPS Act, 1985",Section 21,Criminal,1988,"Provisions under NDPS Act, 1985",Criminal
+45,"POCSO Act, 2012",Section 4,Criminal,2000,"Provisions under POCSO Act, 2012",Criminal
+46,"Prevention of Corruption Act, 1988",Section 7,Criminal,1988,"Provisions under Prevention of Corruption Act, 1988",Criminal
+47,"Competition Act, 2002",Section 3,Corporate,2000,"Provisions under Competition Act, 2002",Corporate
+48,"SARFAESI Act, 2002",Section 13,Banking,2000,"Provisions under SARFAESI Act, 2002",Banking
+49,"RERA Act, 2016",Section 18,Real Estate,2000,"Provisions under RERA Act, 2016",Real Estate
+50,"Environment Protection Act, 1986",Section 15,Environment,1988,"Provisions under Environment Protection Act, 1986",Environment
+51,"Indian Contract Act, 1872",Section 73,Contract,1988,"Provisions under Indian Contract Act, 1872",Contract
+52,"Specific Relief Act, 1963",Section 10,Civil,1988,"Provisions under Specific Relief Act, 1963",Civil
+53,"Motor Vehicles Act, 1988",Section 166,Motor,1988,"Provisions under Motor Vehicles Act, 1988",Motor
+54,"NDPS Act, 1985",Section 21,Criminal,1988,"Provisions under NDPS Act, 1985",Criminal
+55,"POCSO Act, 2012",Section 4,Criminal,2000,"Provisions under POCSO Act, 2012",Criminal
+56,"Prevention of Corruption Act, 1988",Section 7,Criminal,1988,"Provisions under Prevention of Corruption Act, 1988",Criminal
+57,"Competition Act, 2002",Section 3,Corporate,2000,"Provisions under Competition Act, 2002",Corporate
+58,"SARFAESI Act, 2002",Section 13,Banking,2000,"Provisions under SARFAESI Act, 2002",Banking
+59,"RERA Act, 2016",Section 18,Real Estate,2000,"Provisions under RERA Act, 2016",Real Estate
+60,"Environment Protection Act, 1986",Section 15,Environment,1988,"Provisions under Environment Protection Act, 1986",Environment
+61,"Indian Contract Act, 1872",Section 73,Contract,1988,"Provisions under Indian Contract Act, 1872",Contract
+62,"Specific Relief Act, 1963",Section 10,Civil,1988,"Provisions under Specific Relief Act, 1963",Civil
+63,"Motor Vehicles Act, 1988",Section 166,Motor,1988,"Provisions under Motor Vehicles Act, 1988",Motor
+64,"NDPS Act, 1985",Section 21,Criminal,1988,"Provisions under NDPS Act, 1985",Criminal
+65,"POCSO Act, 2012",Section 4,Criminal,2000,"Provisions under POCSO Act, 2012",Criminal
+66,"Prevention of Corruption Act, 1988",Section 7,Criminal,1988,"Provisions under Prevention of Corruption Act, 1988",Criminal
+67,"Competition Act, 2002",Section 3,Corporate,2000,"Provisions under Competition Act, 2002",Corporate
+68,"SARFAESI Act, 2002",Section 13,Banking,2000,"Provisions under SARFAESI Act, 2002",Banking
+69,"RERA Act, 2016",Section 18,Real Estate,2000,"Provisions under RERA Act, 2016",Real Estate
+70,"Environment Protection Act, 1986",Section 15,Environment,1988,"Provisions under Environment Protection Act, 1986",Environment
+71,"Indian Contract Act, 1872",Section 73,Contract,1988,"Provisions under Indian Contract Act, 1872",Contract
+72,"Specific Relief Act, 1963",Section 10,Civil,1988,"Provisions under Specific Relief Act, 1963",Civil
+73,"Motor Vehicles Act, 1988",Section 166,Motor,1988,"Provisions under Motor Vehicles Act, 1988",Motor
+74,"NDPS Act, 1985",Section 21,Criminal,1988,"Provisions under NDPS Act, 1985",Criminal
+75,"POCSO Act, 2012",Section 4,Criminal,2000,"Provisions under POCSO Act, 2012",Criminal
+76,"Prevention of Corruption Act, 1988",Section 7,Criminal,1988,"Provisions under Prevention of Corruption Act, 1988",Criminal
+77,"Competition Act, 2002",Section 3,Corporate,2000,"Provisions under Competition Act, 2002",Corporate
+78,"SARFAESI Act, 2002",Section 13,Banking,2000,"Provisions under SARFAESI Act, 2002",Banking
+79,"RERA Act, 2016",Section 18,Real Estate,2000,"Provisions under RERA Act, 2016",Real Estate
+80,"Environment Protection Act, 1986",Section 15,Environment,1988,"Provisions under Environment Protection Act, 1986",Environment
+81,"Indian Contract Act, 1872",Section 73,Contract,1988,"Provisions under Indian Contract Act, 1872",Contract
+82,"Specific Relief Act, 1963",Section 10,Civil,1988,"Provisions under Specific Relief Act, 1963",Civil
+83,"Motor Vehicles Act, 1988",Section 166,Motor,1988,"Provisions under Motor Vehicles Act, 1988",Motor
+84,"NDPS Act, 1985",Section 21,Criminal,1988,"Provisions under NDPS Act, 1985",Criminal
+85,"POCSO Act, 2012",Section 4,Criminal,2000,"Provisions under POCSO Act, 2012",Criminal
+86,"Prevention of Corruption Act, 1988",Section 7,Criminal,1988,"Provisions under Prevention of Corruption Act, 1988",Criminal
+87,"Competition Act, 2002",Section 3,Corporate,2000,"Provisions under Competition Act, 2002",Corporate
+88,"SARFAESI Act, 2002",Section 13,Banking,2000,"Provisions under SARFAESI Act, 2002",Banking
+89,"RERA Act, 2016",Section 18,Real Estate,2000,"Provisions under RERA Act, 2016",Real Estate
+90,"Environment Protection Act, 1986",Section 15,Environment,1988,"Provisions under Environment Protection Act, 1986",Environment
+91,"Indian Contract Act, 1872",Section 73,Contract,1988,"Provisions under Indian Contract Act, 1872",Contract
+92,"Specific Relief Act, 1963",Section 10,Civil,1988,"Provisions under Specific Relief Act, 1963",Civil
+93,"Motor Vehicles Act, 1988",Section 166,Motor,1988,"Provisions under Motor Vehicles Act, 1988",Motor
+94,"NDPS Act, 1985",Section 21,Criminal,1988,"Provisions under NDPS Act, 1985",Criminal
+95,"POCSO Act, 2012",Section 4,Criminal,2000,"Provisions under POCSO Act, 2012",Criminal
+96,"Prevention of Corruption Act, 1988",Section 7,Criminal,1988,"Provisions under Prevention of Corruption Act, 1988",Criminal
+97,"Competition Act, 2002",Section 3,Corporate,2000,"Provisions under Competition Act, 2002",Corporate
+98,"SARFAESI Act, 2002",Section 13,Banking,2000,"Provisions under SARFAESI Act, 2002",Banking
+99,"RERA Act, 2016",Section 18,Real Estate,2000,"Provisions under RERA Act, 2016",Real Estate
+100,"Environment Protection Act, 1986",Section 15,Environment,1988,"Provisions under Environment Protection Act, 1986",Environment

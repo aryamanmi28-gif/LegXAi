@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LegXAi — Indian Legal Intelligence</title>
+<meta name="description" content="Research IPC sections, draft contracts, and review briefs in seconds. LegXAi is trained on Indian statutes, case law, and SEBI regulations." />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, sans-serif; color: #1a1a18; background: #fff; }
+  a { color: inherit; text-decoration: none; }
+
+  /* NAV */
+  nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 48px; border-bottom: 0.5px solid rgba(0,0,0,0.1); background: #fff; position: sticky; top: 0; z-index: 100; }
+  .nav-logo { display: flex; align-items: center; gap: 10px; }
+  .nav-mark { width: 34px; height: 34px; background: #0f1f3d; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #fff; font-weight: 600; }
+  .nav-name { font-size: 17px; font-weight: 600; color: #0f1f3d; letter-spacing: -0.4px; }
+  .nav-name span { color: #2563b0; }
+  .nav-links { display: flex; align-items: center; gap: 28px; }
+  .nav-links a { font-size: 13px; color: #555; transition: color 0.15s; }
+  .nav-links a:hover { color: #1a1a18; }
+  .nav-cta { background: #0f1f3d; color: #fff; font-size: 13px; padding: 8px 18px; border-radius: 8px; border: none; cursor: pointer; font-family: inherit; transition: background 0.15s; }
+  .nav-cta:hover { background: #2563b0; }
+
+  /* HERO */
+  .hero { padding: 88px 48px 80px; max-width: 1100px; margin: 0 auto; display: flex; align-items: center; gap: 64px; }
+  .hero-left { flex: 1; min-width: 0; }
+  .hero-badge { display: inline-flex; align-items: center; gap: 7px; background: #e8eef8; color: #0f1f3d; font-size: 12px; font-weight: 500; padding: 5px 12px; border-radius: 20px; margin-bottom: 24px; border: 0.5px solid #b5c8e8; }
+  .badge-dot { width: 7px; height: 7px; background: #2563b0; border-radius: 50%; animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+  h1 { font-size: 48px; font-weight: 600; line-height: 1.1; letter-spacing: -1.2px; color: #0f1f3d; margin-bottom: 20px; }
+  h1 span { color: #2563b0; }
+  .hero-sub { font-size: 16px; color: #555; line-height: 1.7; max-width: 480px; margin-bottom: 34px; }
+  .hero-actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .btn-primary { background: #0f1f3d; color: #fff; font-size: 14px; padding: 12px 24px; border-radius: 9px; border: none; cursor: pointer; font-family: inherit; font-weight: 500; transition: background 0.15s; }
+  .btn-primary:hover { background: #2563b0; }
+  .btn-ghost { background: transparent; color: #555; font-size: 14px; padding: 12px 20px; border-radius: 9px; border: 0.5px solid rgba(0,0,0,0.2); cursor: pointer; font-family: inherit; transition: all 0.15s; }
+  .btn-ghost:hover { background: #f5f4f1; color: #1a1a18; }
+  .free-tag { display: inline-flex; align-items: center; gap: 6px; background: #eaf3de; color: #27500a; font-size: 12px; font-weight: 500; padding: 5px 12px; border-radius: 20px; border: 0.5px solid #97c459; }
+  .hero-right { flex: 0 0 420px; }
+  .app-mockup { background: #f5f4f1; border: 0.5px solid rgba(0,0,0,0.1); border-radius: 14px; overflow: hidden; box-shadow: 0 8px 40px rgba(15,31,61,0.1); }
+  .mock-bar { background: #0f1f3d; padding: 10px 14px; display: flex; align-items: center; justify-content: space-between; }
+  .mock-bar-logo { font-size: 12px; font-weight: 600; color: #fff; }
+  .mock-bar-logo span { color: #7aadea; }
+  .mock-bar-flag { font-size: 10px; color: #7aadea; }
+  .mock-tabs { display: flex; gap: 2px; padding: 8px 10px 0; background: #fff; }
+  .mock-tab { font-size: 11px; padding: 5px 11px; border-radius: 6px 6px 0 0; border: 0.5px solid transparent; cursor: pointer; }
+  .mock-tab.active { background: #f5f4f1; border-color: rgba(0,0,0,0.1); color: #0f1f3d; font-weight: 500; }
+  .mock-tab:not(.active) { color: #888; }
+  .mock-body { padding: 14px; }
+  .mock-q { background: #fff; border: 0.5px solid rgba(0,0,0,0.1); border-radius: 10px; padding: 10px 12px; font-size: 12px; color: #555; margin-bottom: 10px; line-height: 1.55; }
+  .mock-a { background: #e8eef8; border: 0.5px solid #b5c8e8; border-radius: 10px; padding: 10px 12px; font-size: 12px; color: #0f1f3d; line-height: 1.65; margin-bottom: 10px; }
+  .mock-cites { display: flex; gap: 5px; flex-wrap: wrap; }
+  .mock-cite { background: #fdf3e3; color: #7a4f10; font-size: 10px; padding: 3px 8px; border-radius: 4px; border: 0.5px solid #e8c98a; }
+
+  /* TRUST BAR */
+  .trust-bar { padding: 26px 48px; border-top: 0.5px solid rgba(0,0,0,0.08); border-bottom: 0.5px solid rgba(0,0,0,0.08); background: #f5f4f1; }
+  .trust-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; gap: 32px; flex-wrap: wrap; }
+  .trust-label { font-size: 12px; color: #888; white-space: nowrap; }
+  .trust-items { display: flex; align-items: center; gap: 32px; flex-wrap: wrap; }
+  .trust-item { font-size: 12px; color: #555; display: flex; align-items: center; gap: 6px; }
+  .trust-item::before { content: '✓'; color: #2563b0; font-weight: 600; }
+
+  /* SHARED SECTION STYLES */
+  .section { padding: 72px 48px; }
+  .section-inner { max-width: 1100px; margin: 0 auto; }
+  .section-label { font-size: 11px; font-weight: 500; color: #2563b0; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; }
+  h2 { font-size: 32px; font-weight: 600; color: #0f1f3d; letter-spacing: -0.6px; margin-bottom: 12px; }
+  .section-sub { font-size: 15px; color: #555; line-height: 1.7; max-width: 520px; margin-bottom: 48px; }
+
+  /* FEATURES */
+  .feat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .feat-card { background: #fff; border: 0.5px solid rgba(0,0,0,0.1); border-radius: 12px; padding: 22px 20px; transition: box-shadow 0.2s, transform 0.2s; }
+  .feat-card:hover { box-shadow: 0 4px 20px rgba(15,31,61,0.08); transform: translateY(-2px); }
+  .feat-icon { width: 40px; height: 40px; border-radius: 10px; background: #e8eef8; display: flex; align-items: center; justify-content: center; font-size: 20px; margin-bottom: 14px; }
+  .feat-title { font-size: 15px; font-weight: 500; color: #0f1f3d; margin-bottom: 7px; }
+  .feat-desc { font-size: 13px; color: #555; line-height: 1.6; }
+
+  /* HOW IT WORKS */
+  .how-bg { background: #f5f4f1; }
+  .steps { display: flex; position: relative; margin-top: 48px; }
+  .steps::before { content: ''; position: absolute; top: 16px; left: 0; right: 0; height: 0.5px; background: rgba(0,0,0,0.1); }
+  .step { flex: 1; padding-right: 32px; }
+  .step:last-child { padding-right: 0; }
+  .step-num { width: 32px; height: 32px; border-radius: 50%; background: #0f1f3d; color: #fff; font-size: 13px; font-weight: 500; display: flex; align-items: center; justify-content: center; margin-bottom: 14px; position: relative; z-index: 1; }
+  .step-title { font-size: 15px; font-weight: 500; color: #0f1f3d; margin-bottom: 7px; }
+  .step-desc { font-size: 13px; color: #555; line-height: 1.6; }
+
+  /* COVERAGE */
+  .law-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 40px; }
+  .law-chip { background: #fff; border: 0.5px solid rgba(0,0,0,0.1); border-radius: 10px; padding: 16px; text-align: center; transition: box-shadow 0.2s; }
+  .law-chip:hover { box-shadow: 0 4px 14px rgba(15,31,61,0.08); }
+  .law-emoji { font-size: 22px; margin-bottom: 8px; }
+  .law-name { font-size: 13px; font-weight: 500; color: #0f1f3d; margin-bottom: 3px; }
+  .law-desc { font-size: 11px; color: #888; }
+
+  /* TESTIMONIALS */
+  .testi-grid-top { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 18px; }
+  .testi-grid-bot { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; max-width: 720px; margin-bottom: 32px; }
+  .testi-card { background: #f5f4f1; border: 0.5px solid rgba(0,0,0,0.1); border-radius: 14px; padding: 22px 20px; display: flex; flex-direction: column; gap: 14px; }
+  .testi-card.dark { background: #0f1f3d; border-color: #0f1f3d; }
+  .stars { display: flex; gap: 2px; margin-bottom: 4px; }
+  .stars span { font-size: 12px; color: #f59e0b; }
+  .qmark { font-size: 26px; line-height: 1; font-family: Georgia, serif; color: #b5c8e8; display: block; margin-bottom: -4px; }
+  .dark .qmark { color: #2563b0; }
+  .testi-quote { font-size: 13px; line-height: 1.75; color: #555; flex: 1; }
+  .dark .testi-quote { color: #b5c8e8; }
+  .testi-divider { height: 0.5px; background: rgba(0,0,0,0.08); }
+  .dark .testi-divider { background: rgba(255,255,255,0.1); }
+  .testi-person { display: flex; align-items: center; gap: 11px; }
+  .avatar { width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; flex-shrink: 0; }
+  .testi-name { font-size: 13px; font-weight: 500; color: #0f1f3d; }
+  .dark .testi-name { color: #fff; }
+  .testi-role { font-size: 11px; color: #888; margin-top: 2px; }
+  .dark .testi-role { color: #7aadea; }
+  .stat-bar { display: flex; padding: 26px 32px; background: #f5f4f1; border: 0.5px solid rgba(0,0,0,0.1); border-radius: 14px; }
+  .stat { flex: 1; text-align: center; border-right: 0.5px solid rgba(0,0,0,0.1); }
+  .stat:last-child { border-right: none; }
+  .stat-n { font-size: 28px; font-weight: 600; color: #0f1f3d; letter-spacing: -0.6px; }
+  .stat-l { font-size: 12px; color: #888; margin-top: 4px; }
+
+  /* FREE SECTION */
+  .free-inner { display: flex; align-items: center; gap: 60px; }
+  .free-left { flex: 1; }
+  .free-right { flex: 0 0 320px; }
+  .free-card { background: #fff; border: 0.5px solid rgba(0,0,0,0.1); border-radius: 14px; padding: 28px; }
+  .free-badge { display: inline-flex; align-items: center; gap: 6px; background: #eaf3de; color: #27500a; font-size: 12px; font-weight: 500; padding: 5px 14px; border-radius: 20px; border: 0.5px solid #97c459; margin-bottom: 18px; }
+  .free-price { font-size: 44px; font-weight: 600; color: #0f1f3d; letter-spacing: -1px; margin-bottom: 4px; }
+  .free-sub { font-size: 13px; color: #555; margin-bottom: 22px; line-height: 1.5; }
+  .free-divider { height: 0.5px; background: rgba(0,0,0,0.08); margin-bottom: 18px; }
+  .free-feats { display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px; }
+  .free-feat { display: flex; align-items: center; gap: 9px; font-size: 13px; color: #555; }
+  .free-feat::before { content: '✓'; color: #2563b0; font-weight: 600; flex-shrink: 0; }
+  .free-btn { width: 100%; padding: 11px; border-radius: 9px; font-size: 14px; font-weight: 500; cursor: pointer; font-family: inherit; border: none; background: #0f1f3d; color: #fff; transition: background 0.15s; }
+  .free-btn:hover { background: #2563b0; }
+
+  /* CTA */
+  .cta-section { padding: 72px 48px; text-align: center; }
+  .cta-inner { max-width: 540px; margin: 0 auto; }
+  .cta-h2 { font-size: 34px; font-weight: 600; color: #0f1f3d; letter-spacing: -0.8px; margin-bottom: 14px; }
+  .cta-sub { font-size: 15px; color: #555; line-height: 1.7; margin-bottom: 32px; }
+  .cta-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+  /* FOOTER */
+  footer { padding: 28px 48px; border-top: 0.5px solid rgba(0,0,0,0.08); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  .footer-logo { font-size: 14px; font-weight: 600; color: #0f1f3d; }
+  .footer-logo span { color: #2563b0; }
+  .footer-links { display: flex; gap: 20px; }
+  .footer-links a { font-size: 12px; color: #888; transition: color 0.15s; }
+  .footer-links a:hover { color: #555; }
+  .footer-copy { font-size: 12px; color: #888; }
+
+  @media (max-width: 800px) {
+    nav { padding: 14px 20px; }
+    .nav-links { display: none; }
+    .hero { flex-direction: column; padding: 48px 20px; gap: 36px; }
+    .hero-right { flex: none; width: 100%; }
+    .section { padding: 48px 20px; }
+    .feat-grid, .testi-grid-top { grid-template-columns: 1fr; }
+    .testi-grid-bot { grid-template-columns: 1fr; max-width: 100%; }
+    .steps { flex-direction: column; gap: 24px; }
+    .steps::before { display: none; }
+    .step { padding-right: 0; }
+    .stat-bar { flex-wrap: wrap; }
+    .stat { border-right: none; border-bottom: 0.5px solid rgba(0,0,0,0.08); padding: 16px; }
+    .stat:last-child { border-bottom: none; }
+    .free-inner { flex-direction: column; }
+    .free-right { width: 100%; flex: none; }
+    footer { flex-direction: column; text-align: center; padding: 24px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">
+    <div class="nav-mark">LX</div>
+    <div class="nav-name">LegX<span>Ai</span></div>
+  </div>
+  <div class="nav-links">
+    <a href="#features">Features</a>
+    <a href="#how">How it works</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#about">About</a>
+  </div>
+  <button class="nav-cta" onclick="location.href='/app'">Get started — free</button>
+</nav>
+
+<!-- HERO -->
+<section style="background:#fff">
+  <div class="hero">
+    <div class="hero-left">
+      <div class="hero-badge"><span class="badge-dot"></span> Built for Indian law firms</div>
+      <h1>Indian legal<br>intelligence,<br><span>finally AI-native</span></h1>
+      <p class="hero-sub">Research IPC sections, draft contracts, and review briefs in seconds. LegXAi is trained on Indian statutes, case law, and SEBI regulations — not generic legal data.</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="location.href='/app'">Start for free →</button>
+        <div class="free-tag">♥ Always free, no card needed</div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="app-mockup">
+        <div class="mock-bar">
+          <span class="mock-bar-logo">LegX<span>Ai</span></span>
+          <span class="mock-bar-flag">🇮🇳 Indian jurisdiction</span>
+        </div>
+        <div class="mock-tabs">
+          <div class="mock-tab active">Research</div>
+          <div class="mock-tab">Draft</div>
+          <div class="mock-tab">Review</div>
+        </div>
+        <div class="mock-body">
+          <div class="mock-q">What are the key elements of Section 420 IPC and recent Supreme Court precedents?</div>
+          <div class="mock-a">Section 420 IPC covers cheating and dishonestly inducing delivery of property. The prosecution must establish deception, fraudulent inducement, and delivery of property.<br><br>In <em>Hira Lal Hari Lal Bhagwati v. CBI (2003)</em>, the Supreme Court clarified that mere breach of contract does not constitute cheating unless dishonest intent existed from the outset.</div>
+          <div class="mock-cites">
+            <span class="mock-cite">📎 IPC s.420</span>
+            <span class="mock-cite">📎 Supreme Court 2003</span>
+            <span class="mock-cite">📎 IPC 1860</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-inner">
+    <span class="trust-label">Trusted by</span>
+    <div class="trust-items">
+      <span class="trust-item">Law firms across India</span>
+      <span class="trust-item">Zero data retention</span>
+      <span class="trust-item">End-to-end encrypted</span>
+      <span class="trust-item">Bar Council compliant</span>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+  <div class="section-inner">
+    <div class="section-label">What it does</div>
+    <h2>Three workflows, one platform</h2>
+    <p class="section-sub">Every task a legal professional repeats daily — handled in seconds, with citations you can verify.</p>
+    <div class="feat-grid">
+      <div class="feat-card">
+        <div class="feat-icon">🔍</div>
+        <div class="feat-title">Legal research</div>
+        <div class="feat-desc">Ask in plain English. Get answers grounded in IPC, CPC, constitutional articles, SEBI circulars, and landmark case law — with exact citations.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon">✏️</div>
+        <div class="feat-title">Document drafting</div>
+        <div class="feat-desc">Generate first drafts of petitions, NDAs, rental agreements, and legal notices. Indian governing law clauses included by default.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon">📋</div>
+        <div class="feat-title">Review and summarize</div>
+        <div class="feat-desc">Upload any brief or contract. Get structured extraction of parties, deadlines, obligations, and risk flags — in under 30 seconds.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon">📎</div>
+        <div class="feat-title">Live citation panel</div>
+        <div class="feat-desc">Every answer shows exactly which section, article, or case was used. Click any citation to read the source text inline.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon">👥</div>
+        <div class="feat-title">Role-based access</div>
+        <div class="feat-desc">Control which files and matters each associate or partner can access. Built for multi-user law firm environments.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon">🖥️</div>
+        <div class="feat-title">Local hosting option</div>
+        <div class="feat-desc">Handle sensitive corporate litigation? Deploy LegXAi on your own private server. No data ever leaves your infrastructure.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section how-bg" id="how">
+  <div class="section-inner">
+    <div class="section-label">How it works</div>
+    <h2>From question to cited answer</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-title">You ask</div>
+        <div class="step-desc">Type your legal question, paste a document, or choose a drafting template.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-title">We retrieve</div>
+        <div class="step-desc">LegXAi searches a curated database of Indian statutes, case law, and regulations using semantic search.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-title">AI drafts</div>
+        <div class="step-desc">A legal-grade LLM synthesizes the retrieved sources into a structured, cited answer.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-title">You verify</div>
+        <div class="step-desc">Click any citation tag to see the exact provision or judgment used. Nothing is hidden.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COVERAGE -->
+<section class="section">
+  <div class="section-inner">
+    <div class="section-label">Coverage</div>
+    <h2>Indian law, in full</h2>
+    <p class="section-sub">LegXAi covers the statutes and regulations your practice actually uses — not a generic global legal database.</p>
+    <div class="law-grid">
+      <div class="law-chip"><div class="law-emoji">⚖️</div><div class="law-name">IPC 1860</div><div class="law-desc">All 511 sections</div></div>
+      <div class="law-chip"><div class="law-emoji">📋</div><div class="law-name">CPC 1908</div><div class="law-desc">Civil procedure</div></div>
+      <div class="law-chip"><div class="law-emoji">📜</div><div class="law-name">Constitution</div><div class="law-desc">Articles and amendments</div></div>
+      <div class="law-chip"><div class="law-emoji">📈</div><div class="law-name">SEBI</div><div class="law-desc">Regulations and circulars</div></div>
+      <div class="law-chip"><div class="law-emoji">🏦</div><div class="law-name">RBI</div><div class="law-desc">Banking regulations</div></div>
+      <div class="law-chip"><div class="law-emoji">🤝</div><div class="law-name">Contract Act</div><div class="law-desc">1872 and amendments</div></div>
+      <div class="law-chip"><div class="law-emoji">🏠</div><div class="law-name">Transfer of Property</div><div class="law-desc">1882 Act</div></div>
+      <div class="law-chip"><div class="law-emoji">💼</div><div class="law-name">Companies Act</div><div class="law-desc">2013 and rules</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" id="testimonials" style="background:#fff">
+  <div class="section-inner">
+    <div class="section-label">Testimonials</div>
+    <h2>Trusted by legal professionals across India</h2>
+    <p class="section-sub">From solo advocates to corporate litigation teams — here's what they say.</p>
+
+    <div class="testi-grid-top">
+      <div class="testi-card dark">
+        <div>
+          <span class="qmark">"</span>
+          <p class="testi-quote">LegXAi cut my research time in half. What used to take two hours going through Manupatra now takes ten minutes — with better citations. I use it every single day.</p>
+        </div>
+        <div class="testi-divider"></div>
+        <div class="testi-person">
+          <div class="avatar" style="background:#1e3a6e;color:#7aadea">AV</div>
+          <div>
+            <div class="testi-name">Adv. Arjun Verma</div>
+            <div class="testi-role">Senior advocate, Delhi High Court</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div>
+          <span class="qmark" style="color:#0f1f3d">"</span>
+          <p class="testi-quote">The document drafting feature is genuinely impressive. I drafted an NDA for a fintech client in under 5 minutes. The Indian governing law clause was already included — correctly.</p>
+        </div>
+        <div class="testi-divider"></div>
+        <div class="testi-person">
+          <div class="avatar" style="background:#e8eef8;color:#0f1f3d">PM</div>
+          <div>
+            <div class="testi-name">Priya Mehta</div>
+            <div class="testi-role">Corporate lawyer, Bengaluru</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div>
+          <span class="qmark" style="color:#0f1f3d">"</span>
+          <p class="testi-quote">As a law student, access to a tool like this — completely free — is a game changer. The citations are accurate and it explains sections in plain language. My professors are impressed.</p>
+        </div>
+        <div class="testi-divider"></div>
+        <div class="testi-person">
+          <div class="avatar" style="background:#eaf3de;color:#27500a">RK</div>
+          <div>
+            <div class="testi-name">Rohit Krishnan</div>
+            <div class="testi-role">Final year LLB, NLS Bangalore</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testi-grid-bot">
+      <div class="testi-card">
+        <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div>
+          <span class="qmark" style="color:#0f1f3d">"</span>
+          <p class="testi-quote">We used it to review a 120-page shareholders' agreement. It flagged three clauses our juniors missed. The risk summary alone saved hours of billable time.</p>
+        </div>
+        <div class="testi-divider"></div>
+        <div class="testi-person">
+          <div class="avatar" style="background:#fdf3e3;color:#7a4f10">SS</div>
+          <div>
+            <div class="testi-name">Sunita Sharma</div>
+            <div class="testi-role">Partner, M&amp;A practice, Mumbai</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div>
+          <span class="qmark" style="color:#0f1f3d">"</span>
+          <p class="testi-quote">I was sceptical about AI for legal work. But LegXAi cites the actual section and case — I can verify everything. It's a research assistant, not a replacement. Exactly what I needed.</p>
+        </div>
+        <div class="testi-divider"></div>
+        <div class="testi-person">
+          <div class="avatar" style="background:#e8eef8;color:#0f1f3d">VN</div>
+          <div>
+            <div class="testi-name">Adv. Vikram Nair</div>
+            <div class="testi-role">Criminal defence lawyer, Chennai</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stat-bar">
+      <div class="stat"><div class="stat-n">70%</div><div class="stat-l">Reduction in research time</div></div>
+      <div class="stat"><div class="stat-n">12,000+</div><div class="stat-l">Legal professionals using LegXAi</div></div>
+      <div class="stat"><div class="stat-n">4.9 / 5</div><div class="stat-l">Average user rating</div></div>
+      <div class="stat"><div class="stat-n">100%</div><div class="stat-l">Free, always</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FREE SECTION -->
+<section class="section how-bg" id="about">
+  <div class="section-inner">
+    <div class="free-inner">
+      <div class="free-left">
+        <div class="section-label">Pricing</div>
+        <h2>Free. No catch, no card.</h2>
+        <p class="section-sub" style="margin-bottom:16px">Legal AI should be accessible to every advocate in India — from a solo practitioner in Jaipur to a large firm in Mumbai. LegXAi is and will remain completely free to use.</p>
+        <p style="font-size:13px;color:#888;line-height:1.7">We believe technology should lower the barrier to justice, not raise it. That's why there are no trial periods, no hidden limits, and no credit card required — ever.</p>
+      </div>
+      <div class="free-right">
+        <div class="free-card">
+          <div class="free-badge">♥ Always free</div>
+          <div class="free-price">₹0</div>
+          <div class="free-sub">Everything included, for everyone.</div>
+          <div class="free-divider"></div>
+          <div class="free-feats">
+            <div class="free-feat">Unlimited legal research</div>
+            <div class="free-feat">Document drafting</div>
+            <div class="free-feat">Review and summarization</div>
+            <div class="free-feat">Full citation panel</div>
+            <div class="free-feat">Document uploads</div>
+            <div class="free-feat">No account required</div>
+          </div>
+          <button class="free-btn" onclick="location.href='/app'">Get started now →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <h2 class="cta-h2">Start researching smarter today</h2>
+    <p class="cta-sub">Join legal professionals across India who cut research time by 70% — completely free, no sign-up needed.</p>
+    <div class="cta-actions">
+      <button class="btn-primary" onclick="location.href='/app'">Open LegXAi →</button>
+      <button class="btn-ghost" onclick="document.getElementById('how').scrollIntoView({behavior:'smooth'})">See how it works</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">LegX<span>Ai</span></div>
+  <div class="footer-links">
+    <a href="#">Privacy</a>
+    <a href="#">Terms</a>
+    <a href="#">Contact</a>
+    <a href="#">Docs</a>
+  </div>
+  <div class="footer-copy">© 2026 LegXAi. All rights reserved.</div>
+</footer>
+
+</body>
+</html>

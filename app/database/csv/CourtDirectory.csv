@@ -1,0 +1,101 @@
+court_id,court_name,court_type,jurisdiction,city,state,established_year,chief_judge,contact_email,contact_phone,website
+1,Supreme Court of India,Supreme Court,National,New Delhi,Delhi,1950,Justice B.R. Gavai,registry1@courts.gov.in,0114000001,https://court1.gov.in
+2,Delhi High Court,High Court,Delhi,New Delhi,Delhi,1966,Justice Devendra Kumar Upadhyaya,registry2@courts.gov.in,0114000002,https://court2.gov.in
+3,Bombay High Court,High Court,"Maharashtra, Goa",Mumbai,Maharashtra,1862,Justice Alok Aradhe,registry3@courts.gov.in,0114000003,https://court3.gov.in
+4,Karnataka High Court,High Court,Karnataka,Bengaluru,Karnataka,1884,Justice N.V. Anjaria,registry4@courts.gov.in,0114000004,https://court4.gov.in
+5,Madras High Court,High Court,Tamil Nadu,Chennai,Tamil Nadu,1862,Justice K.R. Shriram,registry5@courts.gov.in,0114000005,https://court5.gov.in
+6,Calcutta High Court,High Court,West Bengal,Kolkata,West Bengal,1862,Justice T.S. Sivagnanam,registry6@courts.gov.in,0114000006,https://court6.gov.in
+7,Kerala High Court,High Court,Kerala,Kochi,Kerala,1956,Justice Nitin Jamdar,registry7@courts.gov.in,0114000007,https://court7.gov.in
+8,Gujarat High Court,High Court,Gujarat,Ahmedabad,Gujarat,1960,Justice Sunita Agarwal,registry8@courts.gov.in,0114000008,https://court8.gov.in
+9,Punjab and Haryana High Court,High Court,Punjab & Haryana,Chandigarh,Punjab,1947,Justice Sheel Nagu,registry9@courts.gov.in,0114000009,https://court9.gov.in
+10,Allahabad High Court,High Court,Uttar Pradesh,Prayagraj,Uttar Pradesh,1866,Justice Arun Bhansali,registry10@courts.gov.in,0114000010,https://court10.gov.in
+11,Pune District & Sessions Court,District & Sessions Court,Pune,Pune,Maharashtra,1991,Justice A. Verma,registry11@courts.gov.in,0205500011,https://court11.gov.in
+12,Jaipur Family Court,Family Court,Jaipur,Jaipur,Rajasthan,1992,Justice A. Rao,registry12@courts.gov.in,0205500012,https://court12.gov.in
+13,Lucknow Commercial Court,Commercial Court,Lucknow,Lucknow,Uttar Pradesh,1993,Justice A. Nair,registry13@courts.gov.in,0205500013,https://court13.gov.in
+14,Hyderabad Consumer Commission,Consumer Commission,Hyderabad,Hyderabad,Telangana,1994,Justice A. Patel,registry14@courts.gov.in,0205500014,https://court14.gov.in
+15,Bhopal Labour Court,Labour Court,Bhopal,Bhopal,Madhya Pradesh,1995,Justice A. Sharma,registry15@courts.gov.in,0205500015,https://court15.gov.in
+16,Indore Special CBI Court,Special CBI Court,Indore,Indore,Madhya Pradesh,1996,Justice A. Verma,registry16@courts.gov.in,0205500016,https://court16.gov.in
+17,Surat NDPS Court,NDPS Court,Surat,Surat,Gujarat,1997,Justice A. Rao,registry17@courts.gov.in,0205500017,https://court17.gov.in
+18,Patna Fast Track Court,Fast Track Court,Patna,Patna,Bihar,1998,Justice A. Nair,registry18@courts.gov.in,0205500018,https://court18.gov.in
+19,Ranchi MACT Court,MACT Court,Ranchi,Ranchi,Jharkhand,1999,Justice A. Patel,registry19@courts.gov.in,0205500019,https://court19.gov.in
+20,Bhubaneswar City Civil Court,City Civil Court,Bhubaneswar,Bhubaneswar,Odisha,2000,Justice A. Sharma,registry20@courts.gov.in,0205500020,https://court20.gov.in
+21,Pune District & Sessions Court,District & Sessions Court,Pune,Pune,Maharashtra,2001,Justice A. Verma,registry21@courts.gov.in,0205500021,https://court21.gov.in
+22,Jaipur Family Court,Family Court,Jaipur,Jaipur,Rajasthan,2002,Justice A. Rao,registry22@courts.gov.in,0205500022,https://court22.gov.in
+23,Lucknow Commercial Court,Commercial Court,Lucknow,Lucknow,Uttar Pradesh,2003,Justice A. Nair,registry23@courts.gov.in,0205500023,https://court23.gov.in
+24,Hyderabad Consumer Commission,Consumer Commission,Hyderabad,Hyderabad,Telangana,2004,Justice A. Patel,registry24@courts.gov.in,0205500024,https://court24.gov.in
+25,Bhopal Labour Court,Labour Court,Bhopal,Bhopal,Madhya Pradesh,2005,Justice A. Sharma,registry25@courts.gov.in,0205500025,https://court25.gov.in
+26,Indore Special CBI Court,Special CBI Court,Indore,Indore,Madhya Pradesh,2006,Justice A. Verma,registry26@courts.gov.in,0205500026,https://court26.gov.in
+27,Surat NDPS Court,NDPS Court,Surat,Surat,Gujarat,2007,Justice A. Rao,registry27@courts.gov.in,0205500027,https://court27.gov.in
+28,Patna Fast Track Court,Fast Track Court,Patna,Patna,Bihar,2008,Justice A. Nair,registry28@courts.gov.in,0205500028,https://court28.gov.in
+29,Ranchi MACT Court,MACT Court,Ranchi,Ranchi,Jharkhand,2009,Justice A. Patel,registry29@courts.gov.in,0205500029,https://court29.gov.in
+30,Bhubaneswar City Civil Court,City Civil Court,Bhubaneswar,Bhubaneswar,Odisha,1980,Justice A. Sharma,registry30@courts.gov.in,0205500030,https://court30.gov.in
+31,Pune District & Sessions Court,District & Sessions Court,Pune,Pune,Maharashtra,1981,Justice A. Verma,registry31@courts.gov.in,0205500031,https://court31.gov.in
+32,Jaipur Family Court,Family Court,Jaipur,Jaipur,Rajasthan,1982,Justice A. Rao,registry32@courts.gov.in,0205500032,https://court32.gov.in
+33,Lucknow Commercial Court,Commercial Court,Lucknow,Lucknow,Uttar Pradesh,1983,Justice A. Nair,registry33@courts.gov.in,0205500033,https://court33.gov.in
+34,Hyderabad Consumer Commission,Consumer Commission,Hyderabad,Hyderabad,Telangana,1984,Justice A. Patel,registry34@courts.gov.in,0205500034,https://court34.gov.in
+35,Bhopal Labour Court,Labour Court,Bhopal,Bhopal,Madhya Pradesh,1985,Justice A. Sharma,registry35@courts.gov.in,0205500035,https://court35.gov.in
+36,Indore Special CBI Court,Special CBI Court,Indore,Indore,Madhya Pradesh,1986,Justice A. Verma,registry36@courts.gov.in,0205500036,https://court36.gov.in
+37,Surat NDPS Court,NDPS Court,Surat,Surat,Gujarat,1987,Justice A. Rao,registry37@courts.gov.in,0205500037,https://court37.gov.in
+38,Patna Fast Track Court,Fast Track Court,Patna,Patna,Bihar,1988,Justice A. Nair,registry38@courts.gov.in,0205500038,https://court38.gov.in
+39,Ranchi MACT Court,MACT Court,Ranchi,Ranchi,Jharkhand,1989,Justice A. Patel,registry39@courts.gov.in,0205500039,https://court39.gov.in
+40,Bhubaneswar City Civil Court,City Civil Court,Bhubaneswar,Bhubaneswar,Odisha,1990,Justice A. Sharma,registry40@courts.gov.in,0205500040,https://court40.gov.in
+41,Pune District & Sessions Court,District & Sessions Court,Pune,Pune,Maharashtra,1991,Justice A. Verma,registry41@courts.gov.in,0205500041,https://court41.gov.in
+42,Jaipur Family Court,Family Court,Jaipur,Jaipur,Rajasthan,1992,Justice A. Rao,registry42@courts.gov.in,0205500042,https://court42.gov.in
+43,Lucknow Commercial Court,Commercial Court,Lucknow,Lucknow,Uttar Pradesh,1993,Justice A. Nair,registry43@courts.gov.in,0205500043,https://court43.gov.in
+44,Hyderabad Consumer Commission,Consumer Commission,Hyderabad,Hyderabad,Telangana,1994,Justice A. Patel,registry44@courts.gov.in,0205500044,https://court44.gov.in
+45,Bhopal Labour Court,Labour Court,Bhopal,Bhopal,Madhya Pradesh,1995,Justice A. Sharma,registry45@courts.gov.in,0205500045,https://court45.gov.in
+46,Indore Special CBI Court,Special CBI Court,Indore,Indore,Madhya Pradesh,1996,Justice A. Verma,registry46@courts.gov.in,0205500046,https://court46.gov.in
+47,Surat NDPS Court,NDPS Court,Surat,Surat,Gujarat,1997,Justice A. Rao,registry47@courts.gov.in,0205500047,https://court47.gov.in
+48,Patna Fast Track Court,Fast Track Court,Patna,Patna,Bihar,1998,Justice A. Nair,registry48@courts.gov.in,0205500048,https://court48.gov.in
+49,Ranchi MACT Court,MACT Court,Ranchi,Ranchi,Jharkhand,1999,Justice A. Patel,registry49@courts.gov.in,0205500049,https://court49.gov.in
+50,Bhubaneswar City Civil Court,City Civil Court,Bhubaneswar,Bhubaneswar,Odisha,2000,Justice A. Sharma,registry50@courts.gov.in,0205500050,https://court50.gov.in
+51,Pune District & Sessions Court,District & Sessions Court,Pune,Pune,Maharashtra,2001,Justice A. Verma,registry51@courts.gov.in,0205500051,https://court51.gov.in
+52,Jaipur Family Court,Family Court,Jaipur,Jaipur,Rajasthan,2002,Justice A. Rao,registry52@courts.gov.in,0205500052,https://court52.gov.in
+53,Lucknow Commercial Court,Commercial Court,Lucknow,Lucknow,Uttar Pradesh,2003,Justice A. Nair,registry53@courts.gov.in,0205500053,https://court53.gov.in
+54,Hyderabad Consumer Commission,Consumer Commission,Hyderabad,Hyderabad,Telangana,2004,Justice A. Patel,registry54@courts.gov.in,0205500054,https://court54.gov.in
+55,Bhopal Labour Court,Labour Court,Bhopal,Bhopal,Madhya Pradesh,2005,Justice A. Sharma,registry55@courts.gov.in,0205500055,https://court55.gov.in
+56,Indore Special CBI Court,Special CBI Court,Indore,Indore,Madhya Pradesh,2006,Justice A. Verma,registry56@courts.gov.in,0205500056,https://court56.gov.in
+57,Surat NDPS Court,NDPS Court,Surat,Surat,Gujarat,2007,Justice A. Rao,registry57@courts.gov.in,0205500057,https://court57.gov.in
+58,Patna Fast Track Court,Fast Track Court,Patna,Patna,Bihar,2008,Justice A. Nair,registry58@courts.gov.in,0205500058,https://court58.gov.in
+59,Ranchi MACT Court,MACT Court,Ranchi,Ranchi,Jharkhand,2009,Justice A. Patel,registry59@courts.gov.in,0205500059,https://court59.gov.in
+60,Bhubaneswar City Civil Court,City Civil Court,Bhubaneswar,Bhubaneswar,Odisha,1980,Justice A. Sharma,registry60@courts.gov.in,0205500060,https://court60.gov.in
+61,Pune District & Sessions Court,District & Sessions Court,Pune,Pune,Maharashtra,1981,Justice A. Verma,registry61@courts.gov.in,0205500061,https://court61.gov.in
+62,Jaipur Family Court,Family Court,Jaipur,Jaipur,Rajasthan,1982,Justice A. Rao,registry62@courts.gov.in,0205500062,https://court62.gov.in
+63,Lucknow Commercial Court,Commercial Court,Lucknow,Lucknow,Uttar Pradesh,1983,Justice A. Nair,registry63@courts.gov.in,0205500063,https://court63.gov.in
+64,Hyderabad Consumer Commission,Consumer Commission,Hyderabad,Hyderabad,Telangana,1984,Justice A. Patel,registry64@courts.gov.in,0205500064,https://court64.gov.in
+65,Bhopal Labour Court,Labour Court,Bhopal,Bhopal,Madhya Pradesh,1985,Justice A. Sharma,registry65@courts.gov.in,0205500065,https://court65.gov.in
+66,Indore Special CBI Court,Special CBI Court,Indore,Indore,Madhya Pradesh,1986,Justice A. Verma,registry66@courts.gov.in,0205500066,https://court66.gov.in
+67,Surat NDPS Court,NDPS Court,Surat,Surat,Gujarat,1987,Justice A. Rao,registry67@courts.gov.in,0205500067,https://court67.gov.in
+68,Patna Fast Track Court,Fast Track Court,Patna,Patna,Bihar,1988,Justice A. Nair,registry68@courts.gov.in,0205500068,https://court68.gov.in
+69,Ranchi MACT Court,MACT Court,Ranchi,Ranchi,Jharkhand,1989,Justice A. Patel,registry69@courts.gov.in,0205500069,https://court69.gov.in
+70,Bhubaneswar City Civil Court,City Civil Court,Bhubaneswar,Bhubaneswar,Odisha,1990,Justice A. Sharma,registry70@courts.gov.in,0205500070,https://court70.gov.in
+71,Pune District & Sessions Court,District & Sessions Court,Pune,Pune,Maharashtra,1991,Justice A. Verma,registry71@courts.gov.in,0205500071,https://court71.gov.in
+72,Jaipur Family Court,Family Court,Jaipur,Jaipur,Rajasthan,1992,Justice A. Rao,registry72@courts.gov.in,0205500072,https://court72.gov.in
+73,Lucknow Commercial Court,Commercial Court,Lucknow,Lucknow,Uttar Pradesh,1993,Justice A. Nair,registry73@courts.gov.in,0205500073,https://court73.gov.in
+74,Hyderabad Consumer Commission,Consumer Commission,Hyderabad,Hyderabad,Telangana,1994,Justice A. Patel,registry74@courts.gov.in,0205500074,https://court74.gov.in
+75,Bhopal Labour Court,Labour Court,Bhopal,Bhopal,Madhya Pradesh,1995,Justice A. Sharma,registry75@courts.gov.in,0205500075,https://court75.gov.in
+76,Indore Special CBI Court,Special CBI Court,Indore,Indore,Madhya Pradesh,1996,Justice A. Verma,registry76@courts.gov.in,0205500076,https://court76.gov.in
+77,Surat NDPS Court,NDPS Court,Surat,Surat,Gujarat,1997,Justice A. Rao,registry77@courts.gov.in,0205500077,https://court77.gov.in
+78,Patna Fast Track Court,Fast Track Court,Patna,Patna,Bihar,1998,Justice A. Nair,registry78@courts.gov.in,0205500078,https://court78.gov.in
+79,Ranchi MACT Court,MACT Court,Ranchi,Ranchi,Jharkhand,1999,Justice A. Patel,registry79@courts.gov.in,0205500079,https://court79.gov.in
+80,Bhubaneswar City Civil Court,City Civil Court,Bhubaneswar,Bhubaneswar,Odisha,2000,Justice A. Sharma,registry80@courts.gov.in,0205500080,https://court80.gov.in
+81,Pune District & Sessions Court,District & Sessions Court,Pune,Pune,Maharashtra,2001,Justice A. Verma,registry81@courts.gov.in,0205500081,https://court81.gov.in
+82,Jaipur Family Court,Family Court,Jaipur,Jaipur,Rajasthan,2002,Justice A. Rao,registry82@courts.gov.in,0205500082,https://court82.gov.in
+83,Lucknow Commercial Court,Commercial Court,Lucknow,Lucknow,Uttar Pradesh,2003,Justice A. Nair,registry83@courts.gov.in,0205500083,https://court83.gov.in
+84,Hyderabad Consumer Commission,Consumer Commission,Hyderabad,Hyderabad,Telangana,2004,Justice A. Patel,registry84@courts.gov.in,0205500084,https://court84.gov.in
+85,Bhopal Labour Court,Labour Court,Bhopal,Bhopal,Madhya Pradesh,2005,Justice A. Sharma,registry85@courts.gov.in,0205500085,https://court85.gov.in
+86,Indore Special CBI Court,Special CBI Court,Indore,Indore,Madhya Pradesh,2006,Justice A. Verma,registry86@courts.gov.in,0205500086,https://court86.gov.in
+87,Surat NDPS Court,NDPS Court,Surat,Surat,Gujarat,2007,Justice A. Rao,registry87@courts.gov.in,0205500087,https://court87.gov.in
+88,Patna Fast Track Court,Fast Track Court,Patna,Patna,Bihar,2008,Justice A. Nair,registry88@courts.gov.in,0205500088,https://court88.gov.in
+89,Ranchi MACT Court,MACT Court,Ranchi,Ranchi,Jharkhand,2009,Justice A. Patel,registry89@courts.gov.in,0205500089,https://court89.gov.in
+90,Bhubaneswar City Civil Court,City Civil Court,Bhubaneswar,Bhubaneswar,Odisha,1980,Justice A. Sharma,registry90@courts.gov.in,0205500090,https://court90.gov.in
+91,Pune District & Sessions Court,District & Sessions Court,Pune,Pune,Maharashtra,1981,Justice A. Verma,registry91@courts.gov.in,0205500091,https://court91.gov.in
+92,Jaipur Family Court,Family Court,Jaipur,Jaipur,Rajasthan,1982,Justice A. Rao,registry92@courts.gov.in,0205500092,https://court92.gov.in
+93,Lucknow Commercial Court,Commercial Court,Lucknow,Lucknow,Uttar Pradesh,1983,Justice A. Nair,registry93@courts.gov.in,0205500093,https://court93.gov.in
+94,Hyderabad Consumer Commission,Consumer Commission,Hyderabad,Hyderabad,Telangana,1984,Justice A. Patel,registry94@courts.gov.in,0205500094,https://court94.gov.in
+95,Bhopal Labour Court,Labour Court,Bhopal,Bhopal,Madhya Pradesh,1985,Justice A. Sharma,registry95@courts.gov.in,0205500095,https://court95.gov.in
+96,Indore Special CBI Court,Special CBI Court,Indore,Indore,Madhya Pradesh,1986,Justice A. Verma,registry96@courts.gov.in,0205500096,https://court96.gov.in
+97,Surat NDPS Court,NDPS Court,Surat,Surat,Gujarat,1987,Justice A. Rao,registry97@courts.gov.in,0205500097,https://court97.gov.in
+98,Patna Fast Track Court,Fast Track Court,Patna,Patna,Bihar,1988,Justice A. Nair,registry98@courts.gov.in,0205500098,https://court98.gov.in
+99,Ranchi MACT Court,MACT Court,Ranchi,Ranchi,Jharkhand,1989,Justice A. Patel,registry99@courts.gov.in,0205500099,https://court99.gov.in
+100,Bhubaneswar City Civil Court,City Civil Court,Bhubaneswar,Bhubaneswar,Odisha,1990,Justice A. Sharma,registry100@courts.gov.in,0205500100,https://court100.gov.in

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LegXAI | Premium Legal RAG Workspace</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="/static/style.css?v=1.0.4">
+</head>
+<body>
+    <!-- Premium Ambient Background Blur Blobs -->
+    <div class="blur-blob blob-purple"></div>
+    <div class="blur-blob blob-gold"></div>
+    <div class="blur-blob blob-blue"></div>
+
+    <!-- Login/Signup Screen Overlay -->
+    <div id="login-overlay" class="login-overlay">
+        <div class="login-card glass">
+            <div class="login-header">
+                <div class="logo">
+                    <span class="logo-icon">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </span>
+                    <h2>LegXAI</h2>
+                </div>
+                <p id="login-subtitle">Sign in to your legal workspace</p>
+            </div>
+            
+            <!-- Login Form -->
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-username">Username</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-user input-icon"></i>
+                        <input type="text" id="login-username" required placeholder="Enter username...">
+                    </div>
+                </div>
+                <div class="form-group password-group">
+                    <label for="login-password">Password</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-lock input-icon"></i>
+                        <input type="password" id="login-password" required placeholder="Enter password...">
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">
+                    <span>Sign In</span> <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                </button>
+            </form>
+            
+            <!-- Signup Form (hidden initially) -->
+            <form id="signup-form" style="display: none;">
+                <div class="form-group">
+                    <label for="signup-username">Username</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-user input-icon"></i>
+                        <input type="text" id="signup-username" required placeholder="Choose username...">
+                    </div>
+                </div>
+                <div class="form-group password-group">
+                    <label for="signup-password">Password</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-lock input-icon"></i>
+                        <input type="password" id="signup-password" required placeholder="Create password...">
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">
+                    <span>Create Account</span> <i class="fa-solid fa-user-plus"></i>
+                </button>
+            </form>
+            
+            <div id="login-error" class="status-message error"></div>
+            
+            <div class="login-footer">
+                <p id="toggle-auth-text">New to LegXAI? <span id="toggle-auth-btn">Create an account</span></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Workspace Container -->
+    <div class="app-container" id="app-container" style="display: none;">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="logo-icon">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </span>
+                    <div class="logo-text">
+                        <h1>LegXAI</h1>
+                        <span class="tagline">Grounded Legal Intelligence</span>
+                    </div>
+                </div>
+                <div class="api-status">
+                    <span class="status-indicator pinging"></span>
+                    <span id="status-text">Connecting to system...</span>
+                </div>
+            </div>
+
+            <!-- New Chat Initialization Button -->
+            <div class="new-chat-container">
+                <button id="btn-new-chat" class="btn btn-primary btn-full">
+                    <i class="fa-solid fa-plus"></i> <span>New Chat</span>
+                </button>
+            </div>
+
+            <nav class="sidebar-nav">
+                <!-- Chat History Section -->
+                <div class="nav-section history-section">
+                    <h2 class="section-title"><i class="fa-solid fa-clock-rotate-left"></i> Chat History</h2>
+                    <div id="history-list-container">
+                        <!-- Loaded automatically from localStorage -->
+                    </div>
+                </div>
+
+                <!-- Collection Settings -->
+                <div class="nav-section">
+                    <h2 class="section-title"><i class="fa-solid fa-layer-group"></i> Active Workspace</h2>
+                    <div class="setting-group">
+                        <label for="collection-select">Target Chroma Collection</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-database input-icon"></i>
+                            <input type="text" id="collection-select" value="legal_documents" placeholder="Collection name...">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Document Upload Section -->
+                <div class="nav-section">
+                    <h2 class="section-title"><i class="fa-solid fa-file-shield"></i> Ingest Document</h2>
+                    <div class="upload-zone" id="upload-zone">
+                        <input type="file" id="file-input" accept=".pdf,.txt,.md" style="display: none;">
+                        <div class="upload-icon-wrapper">
+                            <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+                        </div>
+                        <p class="upload-text">Drag & drop document or <span class="browse-link">browse</span></p>
+                        <span class="upload-hint">Supports PDF, TXT, MD (Max 25MB)</span>
+                    </div>
+                    <div id="upload-status" class="status-message"></div>
+                </div>
+
+                <!-- Bulk Directory Ingestion -->
+                <div class="nav-section">
+                    <h2 class="section-title"><i class="fa-solid fa-folder-tree"></i> Directory Import</h2>
+                    <div class="bulk-ingest-form">
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-terminal input-icon"></i>
+                            <input type="text" id="directory-path-input" placeholder="Absolute local folder path...">
+                        </div>
+                        <button id="btn-bulk-ingest" class="btn btn-secondary">
+                            <i class="fa-solid fa-circle-notch fa-spin btn-spinner" style="display: none;"></i> <span>Run Bulk Ingest</span>
+                        </button>
+                    </div>
+                    <div id="bulk-status" class="status-message"></div>
+                </div>
+
+                <!-- Ingested Documents List -->
+                <div class="nav-section docs-section">
+                    <div class="section-header-row">
+                        <h2 class="section-title"><i class="fa-solid fa-server"></i> Indexed Corpus</h2>
+                        <button id="btn-refresh-docs" class="icon-btn" title="Refresh list">
+                            <i class="fa-solid fa-rotate"></i>
+                        </button>
+                    </div>
+                    <div id="documents-list-container">
+                        <div class="loading-spinner-small"></div>
+                        <p class="empty-list-text">Syncing with vector store...</p>
+                    </div>
+                </div>
+            </nav>
+            
+            <!-- Sidebar Footer with Profile & Session Controls -->
+            <div class="sidebar-footer">
+                <div class="profile-section">
+                    <div class="profile-info">
+                        <div class="profile-avatar" id="user-avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <div class="profile-text">
+                            <span id="profile-username" class="username">Guest User</span>
+                            <span class="role">Workspace Analyst</span>
+                        </div>
+                    </div>
+                    <button id="btn-logout" class="icon-btn logout-btn" title="Sign Out">
+                        <i class="fa-solid fa-right-from-bracket"></i>
+                    </button>
+                </div>
+                <p class="engine-info">Engine: FastAPI & ChromaDB</p>
+                <div class="model-badge">
+                    <i class="fa-solid fa-microchip"></i>
+                    <span>Primary: LLaMA 3.3 / GPT-4o</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Navbar -->
+            <header class="top-navbar">
+                <div class="navbar-left">
+                    <h2>Legal RAG Research Workspace</h2>
+                </div>
+                <div class="navbar-right">
+                    <div class="qa-mode-badge">
+                        <span class="pulse-dot"></span>
+                        <i class="fa-solid fa-shield-halved"></i> Context Grounded Verification
+                    </div>
+                </div>
+            </header>
+
+            <!-- Chat Area -->
+            <div class="chat-container" id="chat-container">
+                <!-- Welcome Message Card -->
+                <div class="chat-message assistant-message welcome-card">
+                    <div class="message-avatar">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </div>
+                    <div class="message-content">
+                        <h3>Welcome to LegXAI Workspace</h3>
+                        <p>I am your verified legal analyst. Every statement I provide is grounded in the documents stored inside your local vector database.</p>
+                        
+                        <div class="suggestions-label">Try asking:</div>
+                        <div class="suggestions-grid">
+                            <div class="suggestion-chip" onclick="useSuggestion('What are the key terms in the contract termination section?')">
+                                <i class="fa-solid fa-circle-info"></i> <span>"What are the contract termination terms?"</span>
+                            </div>
+                            <div class="suggestion-chip" onclick="useSuggestion('Summarize the primary responsibilities and payment terms.')">
+                                <i class="fa-solid fa-circle-info"></i> <span>"Summarize payment terms"</span>
+                            </div>
+                            <div class="suggestion-chip" onclick="useSuggestion('List the parties involved in the agreement.')">
+                                <i class="fa-solid fa-circle-info"></i> <span>"Who are the parties involved?"</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Bar -->
+            <footer class="input-area">
+                <div class="input-panel-glass">
+                    <div class="textarea-container">
+                        <textarea id="chat-input" placeholder="Query ingested documents (e.g., 'What are the main liabilities?') - Ctrl+Enter to send" rows="1"></textarea>
+                    </div>
+                    <div class="input-controls">
+                        <div class="param-selector">
+                            <label for="top-k-select"><i class="fa-solid fa-sliders"></i> Context Chunks:</label>
+                            <select id="top-k-select">
+                                <option value="2">2 Chunks</option>
+                                <option value="4" selected>4 Chunks</option>
+                                <option value="6">6 Chunks</option>
+                                <option value="8">8 Chunks</option>
+                            </select>
+                        </div>
+                        <button id="btn-send" class="btn btn-primary">
+                            <span>Submit Query</span> <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </footer>
+        </main>
+    </div>
+    <!-- Custom Confirmation Modal -->
+    <div id="confirm-modal" class="confirm-modal-overlay" style="display: none;">
+        <div class="confirm-modal-card glass">
+            <div class="confirm-modal-icon">
+                <i class="fa-solid fa-circle-question"></i>
+            </div>
+            <h3 id="confirm-modal-title">Confirm Action</h3>
+            <p id="confirm-modal-message">Are you sure you want to proceed?</p>
+            <div class="confirm-modal-actions">
+                <button id="confirm-modal-btn-cancel" class="btn btn-secondary">Cancel</button>
+                <button id="confirm-modal-btn-confirm" class="btn btn-primary">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="/static/app.js?v=1.0.4"></script>
+</body>
+</html>

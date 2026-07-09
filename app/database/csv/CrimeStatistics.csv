@@ -1,0 +1,101 @@
+stat_id,case_id,crime_category,offence_type,crime_location,state,incident_date,fir_number,accused_count,victim_count,investigation_status,conviction_status,sentence,fine_amount
+1,1,Financial Crime,Fraud,Bengaluru,Karnataka,2025-02-02,FIR/KA/2025/5001,2,2,Chargesheet Filed,Convicted,5 Years Imprisonment,52500
+2,2,Cyber Crime,Identity Theft,Mumbai,Maharashtra,2025-03-03,FIR/MA/2025/5002,3,3,Trial in Progress,Acquitted,Fine Only,55000
+3,3,Property Crime,Criminal Trespass,Delhi,Delhi,2025-04-04,FIR/DE/2025/5003,4,4,Closed,Pending,Case Pending,57500
+4,4,Domestic Crime,Domestic Violence,Chennai,Tamil Nadu,2025-05-05,FIR/TA/2025/5004,5,1,Investigation Ongoing,Convicted,5 Years Imprisonment,60000
+5,5,Economic Offence,Money Laundering,Hyderabad,Telangana,2025-06-06,FIR/TE/2025/5005,1,2,Chargesheet Filed,Acquitted,Fine Only,62500
+6,6,Tax Offence,GST Evasion,Kolkata,West Bengal,2025-07-07,FIR/WE/2025/5006,2,3,Trial in Progress,Pending,Case Pending,65000
+7,7,Banking Crime,Loan Fraud,Ahmedabad,Gujarat,2025-08-08,FIR/GU/2025/5007,3,4,Closed,Convicted,5 Years Imprisonment,67500
+8,8,Environmental Crime,Illegal Dumping,Kochi,Kerala,2025-09-09,FIR/KE/2025/5008,4,1,Investigation Ongoing,Acquitted,Fine Only,70000
+9,9,Consumer Fraud,Misleading Advertisement,Jaipur,Rajasthan,2025-10-10,FIR/RA/2025/5009,5,2,Chargesheet Filed,Pending,Case Pending,72500
+10,10,Corporate Crime,Corporate Fraud,Lucknow,Uttar Pradesh,2025-11-11,FIR/UT/2025/5010,1,3,Trial in Progress,Convicted,5 Years Imprisonment,75000
+11,11,Financial Crime,Fraud,Bengaluru,Karnataka,2025-12-12,FIR/KA/2025/5011,2,4,Closed,Acquitted,Fine Only,77500
+12,12,Cyber Crime,Identity Theft,Mumbai,Maharashtra,2025-01-13,FIR/MA/2025/5012,3,1,Investigation Ongoing,Pending,Case Pending,80000
+13,13,Property Crime,Criminal Trespass,Delhi,Delhi,2025-02-14,FIR/DE/2025/5013,4,2,Chargesheet Filed,Convicted,5 Years Imprisonment,82500
+14,14,Domestic Crime,Domestic Violence,Chennai,Tamil Nadu,2025-03-15,FIR/TA/2025/5014,5,3,Trial in Progress,Acquitted,Fine Only,85000
+15,15,Economic Offence,Money Laundering,Hyderabad,Telangana,2025-04-16,FIR/TE/2025/5015,1,4,Closed,Pending,Case Pending,87500
+16,16,Tax Offence,GST Evasion,Kolkata,West Bengal,2025-05-17,FIR/WE/2025/5016,2,1,Investigation Ongoing,Convicted,5 Years Imprisonment,90000
+17,17,Banking Crime,Loan Fraud,Ahmedabad,Gujarat,2025-06-18,FIR/GU/2025/5017,3,2,Chargesheet Filed,Acquitted,Fine Only,92500
+18,18,Environmental Crime,Illegal Dumping,Kochi,Kerala,2025-07-19,FIR/KE/2025/5018,4,3,Trial in Progress,Pending,Case Pending,95000
+19,19,Consumer Fraud,Misleading Advertisement,Jaipur,Rajasthan,2025-08-20,FIR/RA/2025/5019,5,4,Closed,Convicted,5 Years Imprisonment,97500
+20,20,Corporate Crime,Corporate Fraud,Lucknow,Uttar Pradesh,2025-09-21,FIR/UT/2025/5020,1,1,Investigation Ongoing,Acquitted,Fine Only,100000
+21,21,Financial Crime,Fraud,Bengaluru,Karnataka,2025-10-22,FIR/KA/2025/5021,2,2,Chargesheet Filed,Pending,Case Pending,102500
+22,22,Cyber Crime,Identity Theft,Mumbai,Maharashtra,2025-11-23,FIR/MA/2025/5022,3,3,Trial in Progress,Convicted,5 Years Imprisonment,105000
+23,23,Property Crime,Criminal Trespass,Delhi,Delhi,2025-12-24,FIR/DE/2025/5023,4,4,Closed,Acquitted,Fine Only,107500
+24,24,Domestic Crime,Domestic Violence,Chennai,Tamil Nadu,2025-01-25,FIR/TA/2025/5024,5,1,Investigation Ongoing,Pending,Case Pending,110000
+25,25,Economic Offence,Money Laundering,Hyderabad,Telangana,2025-02-26,FIR/TE/2025/5025,1,2,Chargesheet Filed,Convicted,5 Years Imprisonment,112500
+26,26,Tax Offence,GST Evasion,Kolkata,West Bengal,2025-03-27,FIR/WE/2025/5026,2,3,Trial in Progress,Acquitted,Fine Only,115000
+27,27,Banking Crime,Loan Fraud,Ahmedabad,Gujarat,2025-04-28,FIR/GU/2025/5027,3,4,Closed,Pending,Case Pending,117500
+28,28,Environmental Crime,Illegal Dumping,Kochi,Kerala,2025-05-01,FIR/KE/2025/5028,4,1,Investigation Ongoing,Convicted,5 Years Imprisonment,120000
+29,29,Consumer Fraud,Misleading Advertisement,Jaipur,Rajasthan,2025-06-02,FIR/RA/2025/5029,5,2,Chargesheet Filed,Acquitted,Fine Only,122500
+30,30,Corporate Crime,Corporate Fraud,Lucknow,Uttar Pradesh,2025-07-03,FIR/UT/2025/5030,1,3,Trial in Progress,Pending,Case Pending,125000
+31,31,Financial Crime,Fraud,Bengaluru,Karnataka,2025-08-04,FIR/KA/2025/5031,2,4,Closed,Convicted,5 Years Imprisonment,127500
+32,32,Cyber Crime,Identity Theft,Mumbai,Maharashtra,2025-09-05,FIR/MA/2025/5032,3,1,Investigation Ongoing,Acquitted,Fine Only,130000
+33,33,Property Crime,Criminal Trespass,Delhi,Delhi,2025-10-06,FIR/DE/2025/5033,4,2,Chargesheet Filed,Pending,Case Pending,132500
+34,34,Domestic Crime,Domestic Violence,Chennai,Tamil Nadu,2025-11-07,FIR/TA/2025/5034,5,3,Trial in Progress,Convicted,5 Years Imprisonment,135000
+35,35,Economic Offence,Money Laundering,Hyderabad,Telangana,2025-12-08,FIR/TE/2025/5035,1,4,Closed,Acquitted,Fine Only,137500
+36,36,Tax Offence,GST Evasion,Kolkata,West Bengal,2025-01-09,FIR/WE/2025/5036,2,1,Investigation Ongoing,Pending,Case Pending,140000
+37,37,Banking Crime,Loan Fraud,Ahmedabad,Gujarat,2025-02-10,FIR/GU/2025/5037,3,2,Chargesheet Filed,Convicted,5 Years Imprisonment,142500
+38,38,Environmental Crime,Illegal Dumping,Kochi,Kerala,2025-03-11,FIR/KE/2025/5038,4,3,Trial in Progress,Acquitted,Fine Only,145000
+39,39,Consumer Fraud,Misleading Advertisement,Jaipur,Rajasthan,2025-04-12,FIR/RA/2025/5039,5,4,Closed,Pending,Case Pending,147500
+40,40,Corporate Crime,Corporate Fraud,Lucknow,Uttar Pradesh,2025-05-13,FIR/UT/2025/5040,1,1,Investigation Ongoing,Convicted,5 Years Imprisonment,150000
+41,41,Financial Crime,Fraud,Bengaluru,Karnataka,2025-06-14,FIR/KA/2025/5041,2,2,Chargesheet Filed,Acquitted,Fine Only,152500
+42,42,Cyber Crime,Identity Theft,Mumbai,Maharashtra,2025-07-15,FIR/MA/2025/5042,3,3,Trial in Progress,Pending,Case Pending,155000
+43,43,Property Crime,Criminal Trespass,Delhi,Delhi,2025-08-16,FIR/DE/2025/5043,4,4,Closed,Convicted,5 Years Imprisonment,157500
+44,44,Domestic Crime,Domestic Violence,Chennai,Tamil Nadu,2025-09-17,FIR/TA/2025/5044,5,1,Investigation Ongoing,Acquitted,Fine Only,160000
+45,45,Economic Offence,Money Laundering,Hyderabad,Telangana,2025-10-18,FIR/TE/2025/5045,1,2,Chargesheet Filed,Pending,Case Pending,162500
+46,46,Tax Offence,GST Evasion,Kolkata,West Bengal,2025-11-19,FIR/WE/2025/5046,2,3,Trial in Progress,Convicted,5 Years Imprisonment,165000
+47,47,Banking Crime,Loan Fraud,Ahmedabad,Gujarat,2025-12-20,FIR/GU/2025/5047,3,4,Closed,Acquitted,Fine Only,167500
+48,48,Environmental Crime,Illegal Dumping,Kochi,Kerala,2025-01-21,FIR/KE/2025/5048,4,1,Investigation Ongoing,Pending,Case Pending,170000
+49,49,Consumer Fraud,Misleading Advertisement,Jaipur,Rajasthan,2025-02-22,FIR/RA/2025/5049,5,2,Chargesheet Filed,Convicted,5 Years Imprisonment,172500
+50,50,Corporate Crime,Corporate Fraud,Lucknow,Uttar Pradesh,2025-03-23,FIR/UT/2025/5050,1,3,Trial in Progress,Acquitted,Fine Only,175000
+51,51,Financial Crime,Fraud,Bengaluru,Karnataka,2025-04-24,FIR/KA/2025/5051,2,4,Closed,Pending,Case Pending,177500
+52,52,Cyber Crime,Identity Theft,Mumbai,Maharashtra,2025-05-25,FIR/MA/2025/5052,3,1,Investigation Ongoing,Convicted,5 Years Imprisonment,180000
+53,53,Property Crime,Criminal Trespass,Delhi,Delhi,2025-06-26,FIR/DE/2025/5053,4,2,Chargesheet Filed,Acquitted,Fine Only,182500
+54,54,Domestic Crime,Domestic Violence,Chennai,Tamil Nadu,2025-07-27,FIR/TA/2025/5054,5,3,Trial in Progress,Pending,Case Pending,185000
+55,55,Economic Offence,Money Laundering,Hyderabad,Telangana,2025-08-28,FIR/TE/2025/5055,1,4,Closed,Convicted,5 Years Imprisonment,187500
+56,56,Tax Offence,GST Evasion,Kolkata,West Bengal,2025-09-01,FIR/WE/2025/5056,2,1,Investigation Ongoing,Acquitted,Fine Only,190000
+57,57,Banking Crime,Loan Fraud,Ahmedabad,Gujarat,2025-10-02,FIR/GU/2025/5057,3,2,Chargesheet Filed,Pending,Case Pending,192500
+58,58,Environmental Crime,Illegal Dumping,Kochi,Kerala,2025-11-03,FIR/KE/2025/5058,4,3,Trial in Progress,Convicted,5 Years Imprisonment,195000
+59,59,Consumer Fraud,Misleading Advertisement,Jaipur,Rajasthan,2025-12-04,FIR/RA/2025/5059,5,4,Closed,Acquitted,Fine Only,197500
+60,60,Corporate Crime,Corporate Fraud,Lucknow,Uttar Pradesh,2025-01-05,FIR/UT/2025/5060,1,1,Investigation Ongoing,Pending,Case Pending,200000
+61,61,Financial Crime,Fraud,Bengaluru,Karnataka,2025-02-06,FIR/KA/2025/5061,2,2,Chargesheet Filed,Convicted,5 Years Imprisonment,202500
+62,62,Cyber Crime,Identity Theft,Mumbai,Maharashtra,2025-03-07,FIR/MA/2025/5062,3,3,Trial in Progress,Acquitted,Fine Only,205000
+63,63,Property Crime,Criminal Trespass,Delhi,Delhi,2025-04-08,FIR/DE/2025/5063,4,4,Closed,Pending,Case Pending,207500
+64,64,Domestic Crime,Domestic Violence,Chennai,Tamil Nadu,2025-05-09,FIR/TA/2025/5064,5,1,Investigation Ongoing,Convicted,5 Years Imprisonment,210000
+65,65,Economic Offence,Money Laundering,Hyderabad,Telangana,2025-06-10,FIR/TE/2025/5065,1,2,Chargesheet Filed,Acquitted,Fine Only,212500
+66,66,Tax Offence,GST Evasion,Kolkata,West Bengal,2025-07-11,FIR/WE/2025/5066,2,3,Trial in Progress,Pending,Case Pending,215000
+67,67,Banking Crime,Loan Fraud,Ahmedabad,Gujarat,2025-08-12,FIR/GU/2025/5067,3,4,Closed,Convicted,5 Years Imprisonment,217500
+68,68,Environmental Crime,Illegal Dumping,Kochi,Kerala,2025-09-13,FIR/KE/2025/5068,4,1,Investigation Ongoing,Acquitted,Fine Only,220000
+69,69,Consumer Fraud,Misleading Advertisement,Jaipur,Rajasthan,2025-10-14,FIR/RA/2025/5069,5,2,Chargesheet Filed,Pending,Case Pending,222500
+70,70,Corporate Crime,Corporate Fraud,Lucknow,Uttar Pradesh,2025-11-15,FIR/UT/2025/5070,1,3,Trial in Progress,Convicted,5 Years Imprisonment,225000
+71,71,Financial Crime,Fraud,Bengaluru,Karnataka,2025-12-16,FIR/KA/2025/5071,2,4,Closed,Acquitted,Fine Only,227500
+72,72,Cyber Crime,Identity Theft,Mumbai,Maharashtra,2025-01-17,FIR/MA/2025/5072,3,1,Investigation Ongoing,Pending,Case Pending,230000
+73,73,Property Crime,Criminal Trespass,Delhi,Delhi,2025-02-18,FIR/DE/2025/5073,4,2,Chargesheet Filed,Convicted,5 Years Imprisonment,232500
+74,74,Domestic Crime,Domestic Violence,Chennai,Tamil Nadu,2025-03-19,FIR/TA/2025/5074,5,3,Trial in Progress,Acquitted,Fine Only,235000
+75,75,Economic Offence,Money Laundering,Hyderabad,Telangana,2025-04-20,FIR/TE/2025/5075,1,4,Closed,Pending,Case Pending,237500
+76,76,Tax Offence,GST Evasion,Kolkata,West Bengal,2025-05-21,FIR/WE/2025/5076,2,1,Investigation Ongoing,Convicted,5 Years Imprisonment,240000
+77,77,Banking Crime,Loan Fraud,Ahmedabad,Gujarat,2025-06-22,FIR/GU/2025/5077,3,2,Chargesheet Filed,Acquitted,Fine Only,242500
+78,78,Environmental Crime,Illegal Dumping,Kochi,Kerala,2025-07-23,FIR/KE/2025/5078,4,3,Trial in Progress,Pending,Case Pending,245000
+79,79,Consumer Fraud,Misleading Advertisement,Jaipur,Rajasthan,2025-08-24,FIR/RA/2025/5079,5,4,Closed,Convicted,5 Years Imprisonment,247500
+80,80,Corporate Crime,Corporate Fraud,Lucknow,Uttar Pradesh,2025-09-25,FIR/UT/2025/5080,1,1,Investigation Ongoing,Acquitted,Fine Only,250000
+81,81,Financial Crime,Fraud,Bengaluru,Karnataka,2025-10-26,FIR/KA/2025/5081,2,2,Chargesheet Filed,Pending,Case Pending,252500
+82,82,Cyber Crime,Identity Theft,Mumbai,Maharashtra,2025-11-27,FIR/MA/2025/5082,3,3,Trial in Progress,Convicted,5 Years Imprisonment,255000
+83,83,Property Crime,Criminal Trespass,Delhi,Delhi,2025-12-28,FIR/DE/2025/5083,4,4,Closed,Acquitted,Fine Only,257500
+84,84,Domestic Crime,Domestic Violence,Chennai,Tamil Nadu,2025-01-01,FIR/TA/2025/5084,5,1,Investigation Ongoing,Pending,Case Pending,260000
+85,85,Economic Offence,Money Laundering,Hyderabad,Telangana,2025-02-02,FIR/TE/2025/5085,1,2,Chargesheet Filed,Convicted,5 Years Imprisonment,262500
+86,86,Tax Offence,GST Evasion,Kolkata,West Bengal,2025-03-03,FIR/WE/2025/5086,2,3,Trial in Progress,Acquitted,Fine Only,265000
+87,87,Banking Crime,Loan Fraud,Ahmedabad,Gujarat,2025-04-04,FIR/GU/2025/5087,3,4,Closed,Pending,Case Pending,267500
+88,88,Environmental Crime,Illegal Dumping,Kochi,Kerala,2025-05-05,FIR/KE/2025/5088,4,1,Investigation Ongoing,Convicted,5 Years Imprisonment,270000
+89,89,Consumer Fraud,Misleading Advertisement,Jaipur,Rajasthan,2025-06-06,FIR/RA/2025/5089,5,2,Chargesheet Filed,Acquitted,Fine Only,272500
+90,90,Corporate Crime,Corporate Fraud,Lucknow,Uttar Pradesh,2025-07-07,FIR/UT/2025/5090,1,3,Trial in Progress,Pending,Case Pending,275000
+91,91,Financial Crime,Fraud,Bengaluru,Karnataka,2025-08-08,FIR/KA/2025/5091,2,4,Closed,Convicted,5 Years Imprisonment,277500
+92,92,Cyber Crime,Identity Theft,Mumbai,Maharashtra,2025-09-09,FIR/MA/2025/5092,3,1,Investigation Ongoing,Acquitted,Fine Only,280000
+93,93,Property Crime,Criminal Trespass,Delhi,Delhi,2025-10-10,FIR/DE/2025/5093,4,2,Chargesheet Filed,Pending,Case Pending,282500
+94,94,Domestic Crime,Domestic Violence,Chennai,Tamil Nadu,2025-11-11,FIR/TA/2025/5094,5,3,Trial in Progress,Convicted,5 Years Imprisonment,285000
+95,95,Economic Offence,Money Laundering,Hyderabad,Telangana,2025-12-12,FIR/TE/2025/5095,1,4,Closed,Acquitted,Fine Only,287500
+96,96,Tax Offence,GST Evasion,Kolkata,West Bengal,2025-01-13,FIR/WE/2025/5096,2,1,Investigation Ongoing,Pending,Case Pending,290000
+97,97,Banking Crime,Loan Fraud,Ahmedabad,Gujarat,2025-02-14,FIR/GU/2025/5097,3,2,Chargesheet Filed,Convicted,5 Years Imprisonment,292500
+98,98,Environmental Crime,Illegal Dumping,Kochi,Kerala,2025-03-15,FIR/KE/2025/5098,4,3,Trial in Progress,Acquitted,Fine Only,295000
+99,99,Consumer Fraud,Misleading Advertisement,Jaipur,Rajasthan,2025-04-16,FIR/RA/2025/5099,5,4,Closed,Pending,Case Pending,297500
+100,100,Corporate Crime,Corporate Fraud,Lucknow,Uttar Pradesh,2025-05-17,FIR/UT/2025/5100,1,1,Investigation Ongoing,Convicted,5 Years Imprisonment,300000
